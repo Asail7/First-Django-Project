@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #f5f7fa, #eef1f5);
+    color: #222;
+    padding: 40px;
+}
+
+/* MAIN TITLE */
+
+h1{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 48px;
+    color: #6c63ff;
+    letter-spacing: 1px;
+}
+
+/* PAGE TITLES */
+
+h2{
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 32px;
+}
+
+/* LIST STYLE */
+
+ul{
+    list-style: none;
+}
+
+/* CARD EFFECT */
+
+li{
+    background: white;
+    margin-bottom: 20px;
+    padding: 22px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+/* HOVER */
+
+li:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* LINKS */
+
+a{
+    text-decoration: none;
+    color: #6c63ff;
+    font-weight: 600;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+a:hover{
+    color: #4f46e5;
+}
+
+/* PARAGRAPHS */
+
+p{
+    margin-top: 12px;
+    line-height: 1.8;
+    color: #555;
+    font-size: 17px;
+}
+
+/* FOOTER */
+
+footer{
+    margin-top: 50px;
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+}
+
+/* HR */
+
+hr{
+    border: none;
+    height: 1px;
+    background: #ddd;
+    margin: 30px 0;
+}
+
+/* DETAILS PAGE */
+
+body > p{
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background: #6c63ff;
+    border-radius: 10px;
+}
